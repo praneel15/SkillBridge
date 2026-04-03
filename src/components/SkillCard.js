@@ -1,5 +1,4 @@
-git remote set-url origin https://github.com/yourusername/frontend.git
-git push -u origin praneel/**
+/**
  * Enhanced SkillCard Component
  * ==============================
  * Includes skill level badges (Beginner/Intermediate/Expert),
